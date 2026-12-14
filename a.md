@@ -1,0 +1,5 @@
+Hidden Dependencies — Undocumented program calls and distributed business rules complicate application discovery. (Itaú Unibanco) 
+Data & Semantic Incompatibility — VSAM record structures, EBCDIC encoding and numerical precision complicate data transformation. (Venerable Insurance) 
+Performance & Scalability — Preserving batch processing deadlines and workload throughput requires architectural redesign. (Venerable Insurance) 
+Architectural Entanglement — Tightly coupled components and shared data complicate independent migration. (Thoughtworks — 7 million LOC mainframe assessment) 
+Behavioural Equivalence — Preserving business functionality while ensuring uninterrupted production operations. (Banco Santander — Gravity modernization) 
